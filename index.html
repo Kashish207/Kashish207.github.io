@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Kashish's student portfolio">
+<title>Kashish | Portfolio</title>
+<style>
+:root{--purple:#7256d9;--dark:#34245f;--lav:#f0edff;--ink:#211d35;--muted:#716d80;--line:#e9e5f4;--bg:#faf9fe}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}
+.container{width:min(1060px,calc(100% - 36px));margin:auto}header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.95);border-bottom:1px solid var(--line)}
+nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-size:1.35rem;font-weight:800;color:var(--dark)}.logo span,h1 span{color:var(--purple)}
+.nav-links{display:flex;flex-wrap:wrap;gap:20px;color:var(--muted);font-size:.9rem}.nav-links a:hover{color:var(--purple)}
+.hero{display:grid;grid-template-columns:1.4fr .8fr;align-items:center;gap:48px;padding:78px 0 58px}.pill{display:inline-block;background:var(--lav);color:var(--dark);border-radius:50px;padding:7px 13px;font-size:.82rem;font-weight:700}
+h1{font-size:clamp(2.8rem,7vw,4.8rem);line-height:1.08;letter-spacing:-.06em;margin:18px 0 14px}.intro{max-width:610px;color:var(--muted);font-size:1.08rem}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}.button{display:inline-block;padding:11px 17px;border-radius:11px;font-weight:700;border:1px solid var(--line);background:white}.button.primary{background:var(--purple);border-color:var(--purple);color:white}
+.profile{text-align:center;padding:30px 24px;background:linear-gradient(145deg,white,var(--lav));border:1px solid #e5defe;border-radius:25px;box-shadow:0 16px 38px #4934911a}.avatar{width:116px;height:116px;margin:0 auto 16px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#8d76ed,#5e43c4);color:white;font-size:3.5rem;font-weight:800;box-shadow:0 12px 26px #5e43c447}.profile strong{display:block;font-size:1.2rem}.profile p{color:var(--muted);margin:4px 0 0;font-size:.92rem}
+section{padding:34px 0;scroll-margin-top:85px}.section-title{margin-bottom:18px}.section-title h2{margin:0;font-size:clamp(1.7rem,4vw,2.25rem);letter-spacing:-.04em}.section-title p{margin:4px 0 0;color:var(--muted)}
+.card{background:white;border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 7px 22px #30235e09}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill-mark{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:var(--lav);color:var(--dark);font-weight:800;margin-bottom:12px}
+.card h3{margin:0 0 5px;font-size:1.05rem}.card p{margin:0;color:var(--muted);font-size:.93rem}.tag{display:inline-block;margin-top:12px;background:#f4f1ff;color:var(--dark);padding:4px 9px;border-radius:20px;font-size:.76rem;font-weight:700}
+.education{display:flex;gap:17px;align-items:flex-start}.education-dot{width:12px;height:12px;border-radius:50%;background:var(--purple);margin:8px 3px 0;box-shadow:0 0 0 6px var(--lav);flex:0 0 auto}.status{color:var(--purple);font-size:.75rem;text-transform:uppercase;font-weight:800;letter-spacing:.06em}
+.contact{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:28px;border-radius:22px;background:linear-gradient(120deg,#302052,#6047b9);color:white}.contact h2{margin:0}.contact p{color:#e3dcff;margin:5px 0 0}.contact .button{background:white;color:var(--dark);border-color:white;white-space:nowrap}
+footer{padding:30px 0 38px;text-align:center;color:var(--muted);font-size:.86rem}
+@media(max-width:720px){.hero{grid-template-columns:1fr;gap:25px;padding:52px 0 30px}.profile{max-width:370px}.grid{grid-template-columns:1fr}.contact{display:block}.contact .button{margin-top:17px}}
+@media(max-width:470px){nav{align-items:flex-start;flex-direction:column;padding:12px 0;gap:8px}.nav-links{width:100%;justify-content:space-between;gap:7px;font-size:.76rem}.container{width:calc(100% - 28px)}}
+</style>
+</head>
+<body>
+<header><nav class="container" aria-label="Main navigation"><a class="logo" href="#home">Kashish<span>.</span></a><div class="nav-links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></header>
+<main class="container">
+<section class="hero" id="home"><div><span class="pill">BCA Student · Learning & Growing</span><h1>Hi, I'm <span>Kashish!</span></h1><p class="intro">I am an aspiring software and web developer, currently pursuing BCA. I am learning programming and web development step by step, and I enjoy exploring technology and problem-solving.</p><div class="buttons"><a class="button primary" href="#projects">Explore My Work</a><a class="button" href="#contact">Get in Touch</a></div></div><aside class="profile"><div class="avatar" aria-label="Kashish's initial">K</div><strong>Kashish</strong><p>BCA · Second Year</p><p>Banasthali Vidyapith</p><span class="tag">Aspiring Developer</span></aside></section>
+<section id="about"><div class="section-title"><h2>About Me</h2><p>A little introduction.</p></div><div class="card">I am pursuing a Bachelor of Computer Applications (BCA) at Banasthali Vidyapith. I have studied the basics of C and C++ programming and Data Structures & Algorithms, and I am continuing to practise these subjects. I am also beginning my web-development journey by learning HTML and CSS. My goal is to keep learning, build useful projects and grow towards a career in software or web development.</div></section>
+<section id="skills"><div class="section-title"><h2>Skills & Learning</h2><p>What I have studied and what I am learning now.</p></div><div class="grid">
+<article class="card"><div class="skill-mark">C</div><h3>C Programming</h3><p>Studied the fundamentals and continuing to practise programming.</p><span class="tag">Building foundations</span></article>
+<article class="card"><div class="skill-mark">C++</div><h3>C++ Programming</h3><p>Studied basic concepts and working to improve through practice.</p><span class="tag">Building foundations</span></article>
+<article class="card"><div class="skill-mark">DSA</div><h3>Data Structures & Algorithms</h3><p>Studying data structures, algorithms and problem-solving.</p><span class="tag">Learning & practising</span></article>
+<article class="card"><div class="skill-mark">HTML</div><h3>HTML</h3><p>Learning how to create the structure of web pages.</p><span class="tag">Currently learning</span></article>
+<article class="card"><div class="skill-mark">CSS</div><h3>CSS</h3><p>Next step: learning how to style and design web pages.</p><span class="tag">Planned learning</span></article>
+</div></section>
+<section id="education"><div class="section-title"><h2>Education</h2><p>My academic journey.</p></div><div class="card education"><div class="education-dot"></div><div><h3>Bachelor of Computer Applications (BCA)</h3><p>Banasthali Vidyapith</p><span class="tag">Second Year · In Progress</span></div></div></section>
+<section id="projects"><div class="section-title"><h2>Projects</h2><p>My practical work and learning progress.</p></div><div class="grid">
+<article class="card"><span class="status">In Progress</span><h3>Personal Portfolio Website</h3><p>My first web-development project, built while learning HTML and CSS.</p></article>
+<article class="card"><span class="status">Planned</span><h3>C / C++ Practice Project</h3><p>A small programming project will be added after I complete and test it.</p></article>
+<article class="card"><span class="status">Planned</span><h3>DSA Practice</h3><p>Selected data-structure and algorithm exercises will be showcased as I complete them.</p></article>
+</div></section>
+<section id="contact"><div class="contact"><div><h2>Let's Connect</h2><p>I’m learning, building and growing. More contact details will be added here later.</p></div><a class="button" href="#home">Back to top ↑</a></div></section>
+</main><footer>Made with HTML & CSS · © <span id="year"></span> Kashish</footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body></html>
